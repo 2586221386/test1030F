@@ -1,0 +1,218 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e2]:
+  - region "Skip to main content":
+    - link "Skip to main content" [ref=e3] [cursor=pointer]:
+      - /url: "#__docusaurus_skipToContent_fallback"
+  - navigation "Main" [ref=e4]:
+    - generic [ref=e5]:
+      - generic [ref=e6]:
+        - link "Playwright logo Playwright" [ref=e7] [cursor=pointer]:
+          - /url: /
+          - img "Playwright logo" [ref=e9]
+          - generic [ref=e10]: Playwright
+        - link "Docs" [ref=e11] [cursor=pointer]:
+          - /url: /docs/intro
+        - link "API" [ref=e12] [cursor=pointer]:
+          - /url: /docs/api/class-playwright
+        - button "Node.js" [ref=e14] [cursor=pointer]
+        - link "Community" [ref=e15] [cursor=pointer]:
+          - /url: /community/welcome
+      - generic [ref=e16]:
+        - link "GitHub repository" [ref=e17] [cursor=pointer]:
+          - /url: https://github.com/microsoft/playwright
+        - link "Discord server" [ref=e18] [cursor=pointer]:
+          - /url: https://aka.ms/playwright/discord
+        - button "Switch between dark and light mode (currently system mode)" [disabled] [ref=e20]:
+          - img [ref=e21]
+        - button "Search (Command+K)" [ref=e24] [cursor=pointer]:
+          - generic [ref=e25]:
+            - img [ref=e26]
+            - generic [ref=e28]: Search
+  - generic [ref=e29]:
+    - banner [ref=e30]:
+      - generic [ref=e31]:
+        - heading "Playwright enables reliable end-to-end testing for modern web apps." [level=1] [ref=e32]
+        - generic [ref=e33]:
+          - link "Get started" [ref=e34] [cursor=pointer]:
+            - /url: /docs/intro
+          - generic [ref=e35]:
+            - link "Star microsoft/playwright on GitHub" [ref=e36] [cursor=pointer]:
+              - /url: https://github.com/microsoft/playwright
+              - text: Star
+            - link "78k+ stargazers on GitHub" [ref=e38] [cursor=pointer]:
+              - /url: https://github.com/microsoft/playwright/stargazers
+              - text: 78k+
+    - main [ref=e39]:
+      - img "Browsers (Chromium, Firefox, WebKit)" [ref=e41]
+      - generic [ref=e44]:
+        - generic [ref=e45]:
+          - heading "Any browser • Any platform • One API" [level=3] [ref=e46]
+          - generic [ref=e47]:
+            - paragraph [ref=e48]: Cross-browser. Playwright supports all modern rendering engines including Chromium, WebKit, and Firefox.
+            - paragraph [ref=e49]: Cross-platform. Test on Windows, Linux, and macOS, locally or on CI, headless or headed.
+            - paragraph [ref=e50]:
+              - text: Cross-language. Use the Playwright API in
+              - link "TypeScript" [ref=e51] [cursor=pointer]:
+                - /url: https://playwright.dev/docs/intro
+              - text: ","
+              - link "JavaScript" [ref=e52] [cursor=pointer]:
+                - /url: https://playwright.dev/docs/intro
+              - text: ","
+              - link "Python" [ref=e53] [cursor=pointer]:
+                - /url: https://playwright.dev/python/docs/intro
+              - text: ","
+              - link ".NET" [ref=e54] [cursor=pointer]:
+                - /url: https://playwright.dev/dotnet/docs/intro
+              - text: ","
+              - link "Java" [ref=e55] [cursor=pointer]:
+                - /url: https://playwright.dev/java/docs/intro
+              - text: .
+            - paragraph [ref=e56]: Test Mobile Web. Native mobile emulation of Google Chrome for Android and Mobile Safari. The same rendering engine works on your Desktop and in the Cloud.
+        - generic [ref=e57]:
+          - heading [level=3]
+        - generic [ref=e58]:
+          - heading [level=3]
+        - generic [ref=e59]:
+          - heading "Resilient • No flaky tests" [level=3] [ref=e60]
+          - generic [ref=e61]:
+            - paragraph [ref=e62]: Auto-wait. Playwright waits for elements to be actionable prior to performing actions. It also has a rich set of introspection events. The combination of the two eliminates the need for artificial timeouts - the primary cause of flaky tests.
+            - paragraph [ref=e63]: Web-first assertions. Playwright assertions are created specifically for the dynamic web. Checks are automatically retried until the necessary conditions are met.
+            - paragraph [ref=e64]: Tracing. Configure test retry strategy, capture execution trace, videos, screenshots to eliminate flakes.
+        - generic [ref=e65]:
+          - heading "No trade-offs • No limits" [level=3] [ref=e66]
+          - generic [ref=e67]:
+            - paragraph [ref=e68]: Browsers run web content belonging to different origins in different processes. Playwright is aligned with the modern browsers architecture and runs tests out-of-process. This makes Playwright free of the typical in-process test runner limitations.
+            - paragraph [ref=e69]: Multiple everything. Test scenarios that span multiple tabs, multiple origins and multiple users. Create scenarios with different contexts for different users and run them against your server, all in one test.
+            - paragraph [ref=e70]: Trusted events. Hover elements, interact with dynamic controls, produce trusted events. Playwright uses real browser input pipeline indistinguishable from the real user.
+            - paragraph [ref=e71]: Test frames, pierce Shadow DOM. Playwright selectors pierce shadow DOM and allow entering frames seamlessly.
+        - generic [ref=e72]:
+          - heading [level=3]
+        - generic [ref=e73]:
+          - heading [level=3]
+        - generic [ref=e74]:
+          - heading "Full isolation • Fast execution" [level=3] [ref=e75]
+          - generic [ref=e76]:
+            - paragraph [ref=e77]: Browser contexts. Playwright creates a browser context for each test. Browser context is equivalent to a brand new browser profile. This delivers full test isolation with zero overhead. Creating a new browser context only takes a handful of milliseconds.
+            - paragraph [ref=e78]: Log in once. Save the authentication state of the context and reuse it in all the tests. This bypasses repetitive log-in operations in each test, yet delivers full isolation of independent tests.
+        - generic [ref=e79]:
+          - heading "Powerful Tooling" [level=3] [ref=e80]
+          - generic [ref=e81]:
+            - paragraph [ref=e82]:
+              - link "Codegen." [ref=e84] [cursor=pointer]:
+                - /url: docs/codegen
+              - text: Generate tests by recording your actions. Save them into any language.
+            - paragraph [ref=e85]:
+              - link "Playwright inspector." [ref=e87] [cursor=pointer]:
+                - /url: docs/debug#playwright-inspector
+              - text: Inspect page, generate selectors, step through the test execution, see click points, explore execution logs.
+            - paragraph [ref=e88]:
+              - link "Trace Viewer." [ref=e90] [cursor=pointer]:
+                - /url: docs/trace-viewer-intro
+              - text: Capture all the information to investigate the test failure. Playwright trace contains test execution screencast, live DOM snapshots, action explorer, test source, and many more.
+      - generic [ref=e94]:
+        - heading "Chosen by companies and open source projects" [level=2] [ref=e95]
+        - list [ref=e96]:
+          - listitem [ref=e97]:
+            - link "VS Code" [ref=e98] [cursor=pointer]:
+              - /url: https://code.visualstudio.com
+              - img "VS Code" [ref=e99]
+          - listitem:
+            - link "Bing":
+              - /url: https://bing.com
+              - img "Bing"
+          - listitem:
+            - link "Outlook":
+              - /url: https://outlook.com
+              - img "Outlook"
+          - listitem:
+            - link "Disney+ Hotstar":
+              - /url: https://www.hotstar.com/
+              - img "Disney+ Hotstar"
+          - listitem:
+            - link "Material UI":
+              - /url: https://github.com/mui-org/material-ui
+              - img "Material UI"
+          - listitem:
+            - link "ING":
+              - /url: https://github.com/ing-bank/lion
+              - img "ING"
+          - listitem:
+            - link "Adobe":
+              - /url: https://github.com/adobe/spectrum-web-components
+              - img "Adobe"
+          - listitem:
+            - link "React Navigation":
+              - /url: https://github.com/react-navigation/react-navigation
+              - img "React Navigation"
+          - listitem:
+            - link "Accessibility Insights":
+              - /url: https://accessibilityinsights.io/
+              - img "Accessibility Insights"
+  - contentinfo [ref=e100]:
+    - generic [ref=e101]:
+      - generic [ref=e102]:
+        - generic [ref=e103]:
+          - generic [ref=e104]: Learn
+          - list [ref=e105]:
+            - listitem [ref=e106]:
+              - link "Getting started" [ref=e107] [cursor=pointer]:
+                - /url: /docs/intro
+            - listitem [ref=e108]:
+              - link "Playwright Training" [ref=e109] [cursor=pointer]:
+                - /url: https://learn.microsoft.com/en-us/training/modules/build-with-playwright/
+                - text: Playwright Training
+                - img [ref=e110]
+            - listitem [ref=e112]:
+              - link "Learn Videos" [ref=e113] [cursor=pointer]:
+                - /url: /community/learn-videos
+            - listitem [ref=e114]:
+              - link "Feature Videos" [ref=e115] [cursor=pointer]:
+                - /url: /community/feature-videos
+        - generic [ref=e116]:
+          - generic [ref=e117]: Community
+          - list [ref=e118]:
+            - listitem [ref=e119]:
+              - link "Stack Overflow" [ref=e120] [cursor=pointer]:
+                - /url: https://stackoverflow.com/questions/tagged/playwright
+                - text: Stack Overflow
+                - img [ref=e121]
+            - listitem [ref=e123]:
+              - link "Discord" [ref=e124] [cursor=pointer]:
+                - /url: https://aka.ms/playwright/discord
+                - text: Discord
+                - img [ref=e125]
+            - listitem [ref=e127]:
+              - link "Twitter" [ref=e128] [cursor=pointer]:
+                - /url: https://twitter.com/playwrightweb
+                - text: Twitter
+                - img [ref=e129]
+            - listitem [ref=e131]:
+              - link "LinkedIn" [ref=e132] [cursor=pointer]:
+                - /url: https://www.linkedin.com/company/playwrightweb
+                - text: LinkedIn
+                - img [ref=e133]
+        - generic [ref=e135]:
+          - generic [ref=e136]: More
+          - list [ref=e137]:
+            - listitem [ref=e138]:
+              - link "GitHub" [ref=e139] [cursor=pointer]:
+                - /url: https://github.com/microsoft/playwright
+                - text: GitHub
+                - img [ref=e140]
+            - listitem [ref=e142]:
+              - link "YouTube" [ref=e143] [cursor=pointer]:
+                - /url: https://www.youtube.com/channel/UC46Zj8pDH5tDosqm1gd7WTg
+                - text: YouTube
+                - img [ref=e144]
+            - listitem [ref=e146]:
+              - link "Blog" [ref=e147] [cursor=pointer]:
+                - /url: https://dev.to/playwright
+                - text: Blog
+                - img [ref=e148]
+            - listitem [ref=e150]:
+              - link "Ambassadors" [ref=e151] [cursor=pointer]:
+                - /url: /community/ambassadors
+      - generic [ref=e153]: Copyright © 2025 Microsoft
+```
